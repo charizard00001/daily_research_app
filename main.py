@@ -39,7 +39,7 @@ def get_research():
         json={
             "model": "llama-3.3-70b-versatile",
             "messages": [{"role": "user", "content": prompt}],
-            "max_tokens": 4096,
+            "max_tokens": 8192,
             "temperature": 0.9,
         },
         timeout=120,
